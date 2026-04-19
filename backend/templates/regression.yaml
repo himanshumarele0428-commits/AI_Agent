@@ -1,0 +1,10 @@
+name: Regression Testing
+category: Regression
+description: Focus on critical paths and integration points to ensure no breakage.
+depth: High-level
+tone: Technical
+coverage_goals:
+  - Critical feature stability
+  - Data integrity across modules
+  - Side-effect verification
+  - Integration with existing components

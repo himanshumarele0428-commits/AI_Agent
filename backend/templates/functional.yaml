@@ -1,0 +1,11 @@
+name: Functional Testing
+category: Functional
+description: Standard functional test cases focusing on user flow and requirement validation.
+depth: Detailed
+tone: Professional
+coverage_goals:
+  - Happy path scenarios
+  - Positive validation of field inputs
+  - Core business logic verification
+  - Navigation and UI flow
+  - Basic error handling for invalid inputs

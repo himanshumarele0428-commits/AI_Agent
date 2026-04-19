@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+atlassian-python-api
+anthropic
+python-dotenv
+pydantic
+pyyaml
+httpx
+jinja2
+python-multipart

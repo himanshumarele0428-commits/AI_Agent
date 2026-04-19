@@ -1,0 +1,11 @@
+name: Edge Case Testing
+category: Boundary
+description: Focus on unusual inputs, boundary values, and system limits.
+depth: Deep
+tone: Skeptical
+coverage_goals:
+  - Empty or null inputs
+  - Maximum character limits
+  - Special characters and formatting
+  - Out-of-order execution steps
+  - Concurrent user interactions

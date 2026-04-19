@@ -1,0 +1,12 @@
+name: Security Testing
+category: Security
+description: Focus on authentication, authorization, and data exposure.
+depth: Specialized
+tone: Adversarial
+coverage_goals:
+  - Unauthorized access attempts
+  - SQL injection patterns in inputs
+  - XSS validation
+  - Sensitive data masking
+  - Session timeout and multi-tab security
+Sync: Strict

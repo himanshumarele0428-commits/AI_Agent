@@ -1,0 +1,10 @@
+name: Smoke Testing
+category: Smoke
+description: Fast, high-level verification of core functionality.
+depth: Minimal
+tone: Urgent
+coverage_goals:
+  - Can users access the main feature?
+  - Do primary buttons click?
+  - Does data load successfully?
+  - No major crashes on load.
